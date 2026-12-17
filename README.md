@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://nishitha503.github.io" target="_blank">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050806,50:0b2e1d,100:10b981&height=200&section=header&text=Nishitha%20Shehara%20De%20Alwis&fontSize=38&fontColor=00ff88&fontAlignY=38&desc=BSc%20(Hons)%20Computer%20Science%20%E2%80%A2%20Full-Stack%20%26%20AI%2FML%20Engineer&descSize=16&descAlignY=58&descColor=a7f3d0&animation=fadeIn" width="100%" alt="Nishitha Shehara De Alwis Banner" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050806,50:0b2e1d,100:10b981&height=200&section=header&text=Nishitha%20Shehara%20De%20Alwis&fontSize=38&fontColor=00ff88&fontAlignY=38&desc=BSc%20(Hons)%20Computer%20Science%20%7C%20Full-Stack%20%7C%20AI%2FML%20Engineer&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Nishitha Shehara De Alwis Banner" />
   </a>
 
   <a href="https://nishitha503.github.io" target="_blank">
